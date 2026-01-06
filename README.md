@@ -10,7 +10,7 @@
   Refining product strategy, GTM experiments, and scaling early-stage AI ideas into production systems that real users rely on.
 
 - 🌱 **Currently learning:**  
-  Advanced RAG pipelines, applied deep learning, product analytics, and modern MLOps so I can own the full lifecycle—from prototype to reliable, user-facing product.
+  Advanced RAG pipelines, applied deep learning, product analytics, and modern MLOps so I can own the full lifecycle from prototype to reliable, user-facing product.
 
 - 💬 **Ask me about:**  
   AI product roadmapping, RAG architectures, experiment design, startup building as a student, or breaking into AI/ML + product roles with a strong technical background.
